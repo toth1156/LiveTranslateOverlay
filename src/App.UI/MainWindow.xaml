@@ -1,0 +1,21 @@
+<Window
+    x:Class="LiveTranslateOverlay.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Live Translate Overlay - Starter"
+    Height="520" Width="720">
+  <Grid RowDefinitions="Auto,*" Padding="16">
+    <StackPanel Orientation="Horizontal" Spacing="8">
+      <Button x:Name="PickWindowBtn" Content="Pick Window" Click="PickWindowBtn_Click"/>
+      <Button x:Name="StartBtn" Content="Start Overlay" Click="StartBtn_Click" IsEnabled="False"/>
+      <Button x:Name="StopBtn" Content="Stop Overlay" Click="StopBtn_Click" IsEnabled="False"/>
+    </StackPanel>
+    <TextBlock Grid.Row="1" TextWrapping="WrapWholeWords" Margin="0,12,0,0">
+      Select a target window. This starter will lock a transparent overlay to that window and render placeholder boxes.
+      TODO: plug OCR + translation to replace the placeholders.
+    </TextBlock>
+  </Grid>
+</Window>
